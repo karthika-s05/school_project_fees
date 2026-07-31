@@ -1,0 +1,2016 @@
+{
+  message: '/get_leaveType -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-08-31 12:24:21'
+}
+{
+  message: '/get_leaveType -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-08-31 12:33:37'
+}
+{
+  message: '/get_leaveType -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-08-31 12:34:09'
+}
+{
+  message: '/get_leaveType -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-08-31 12:40:35'
+}
+{
+  message: '/get_leaveType -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-08-31 13:04:49'
+}
+{
+  message: '/get_leaveType -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-08-31 13:05:18'
+}
+{
+  message: '/get_student_leave -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-01 14:52:57'
+}
+{
+  message: '/get_student_leave -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-01 14:53:23'
+}
+{
+  message: '/get_student_leave -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-01 14:53:31'
+}
+{
+  message: '/get_student_leave -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-01 14:54:32'
+}
+{
+  message: '/get_student_leave -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-01 14:54:54'
+}
+{
+  message: '/get_student_leave -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-01 15:09:02'
+}
+{
+  message: '/get_student_leave -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-01 15:09:05'
+}
+{
+  message: '/get_student_leave -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-01 15:10:02'
+}
+{
+  message: '/get_student_leave -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-01 15:10:06'
+}
+{
+  message: '/get_student_leave -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-01 15:58:44'
+}
+{
+  message: '/get_student_leave -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-01 16:01:27'
+}
+{
+  message: '/get_student_leave -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-01 16:05:49'
+}
+{
+  message: '/get_leaveType -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-01 16:15:16'
+}
+{
+  message: '/get_student_leave -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-01 16:56:59'
+}
+{
+  message: '/get_student_leave -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-01 16:57:53'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-01 17:52:38'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-01 17:52:45'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-01 17:53:13'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-01 17:54:17'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-01 17:54:55'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-01 17:54:59'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-01 17:55:02'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-01 18:32:48'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 10:51:48'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 10:52:07'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 10:53:36'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:10:26'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:26:16'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:26:36'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:26:47'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:28:11'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:28:17'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:28:30'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:28:33'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:29:28'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:29:55'
+}
+{
+  message: '/delete_notification/2 -- DELETE -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:30:00'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:32:12'
+}
+{
+  message: '/delete_notification/2 -- DELETE -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:33:15'
+}
+{
+  message: '/delete_notification/2 -- DELETE -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:33:54'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:33:59'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:34:13'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:34:16'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:36:21'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:36:27'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:37:08'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:37:14'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:38:55'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:41:59'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:42:10'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:44:52'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:45:33'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:48:31'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:48:34'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:52:47'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:54:04'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:54:07'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:54:34'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:54:37'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:55:21'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:55:45'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:56:18'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:57:06'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:57:17'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:57:45'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:57:57'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 11:58:07'
+}
+{
+  message: '/get_assignment -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 12:11:55'
+}
+{
+  message: '/get_assignment -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 12:11:56'
+}
+{
+  message: '/get_assignment -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 12:28:52'
+}
+{
+  message: '/get_assignment -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 12:28:55'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 13:40:22'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 13:40:35'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 13:40:51'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 13:41:01'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 13:41:25'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 13:41:57'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 13:42:29'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 13:43:05'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 13:44:36'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 13:45:02'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 13:45:17'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 13:46:43'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:15:06'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:15:53'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:16:29'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:18:57'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:19:27'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:19:44'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:20:30'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:20:50'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:21:58'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:22:40'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:24:28'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:25:48'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:26:00'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:26:06'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:26:25'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:27:20'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:27:54'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:47:05'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:47:38'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:48:47'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:49:59'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:50:19'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:50:25'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:51:37'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:52:38'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:53:23'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:54:27'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:55:07'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:55:22'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:55:50'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:56:20'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:57:46'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:58:02'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:58:48'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 14:59:17'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:01:10'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:01:22'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:01:49'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:02:33'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:02:45'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:02:51'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:03:28'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:18:32'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:20:47'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:25:11'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:25:22'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:32:41'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:33:59'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:37:10'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:37:19'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:38:54'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:39:17'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:39:58'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:41:13'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:42:40'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:42:45'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:43:40'
+}
+{
+  message: '/get_assignment -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:43:54'
+}
+{
+  message: '/get_assignment -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:51:47'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 15:54:22'
+}
+{
+  message: '/update_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:14:17'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:21:04'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:25:08'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:25:51'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:27:00'
+}
+{
+  message: '/get_assignment -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:27:05'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:27:37'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:28:27'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:28:54'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:29:01'
+}
+{
+  message: '/get_assignment -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:29:41'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:31:17'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:32:58'
+}
+{
+  message: '/get_assignment -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:37:34'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:38:55'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:38:55'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:39:29'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:40:44'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:40:49'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:40:53'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:41:45'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:41:53'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:42:19'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:47:27'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:49:41'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:50:32'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:52:47'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:53:20'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:53:49'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:54:06'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:54:09'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:55:14'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:55:33'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:56:49'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 16:59:47'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:13:04'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:13:06'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:13:14'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:13:20'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:13:24'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:13:44'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:26:00'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:26:07'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:29:48'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:30:37'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:30:46'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:31:21'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:33:11'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:33:27'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:35:28'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:35:35'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:35:55'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:36:00'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:36:01'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:36:08'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:36:26'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:38:41'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:39:12'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:39:14'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:39:53'
+}
+{
+  message: '/get_Teacher -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:40:49'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:41:49'
+}
+{
+  message: '/update_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:45:43'
+}
+{
+  message: '/update_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:46:27'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:49:21'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:49:28'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:49:30'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:55:46'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:56:04'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:56:25'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:56:55'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:57:06'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:57:17'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:57:58'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:58:23'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:58:28'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:59:03'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:59:10'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:59:24'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 17:59:49'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:00:16'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:00:26'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:00:49'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:01:12'
+}
+{
+  message: '/update_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:01:32'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:01:37'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:01:59'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:02:12'
+}
+{
+  message: '/update_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:02:29'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:02:33'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:09:25'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:09:41'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:09:41'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:09:48'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:09:55'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:09:56'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:09:57'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:09:58'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:09:58'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:09:59'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:10:00'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:10:06'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:10:09'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:10:58'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:11:57'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:12:00'
+}
+{
+  message: '/update_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:19:10'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:22:58'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:24:02'
+}
+{
+  message: '/update_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:24:58'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:24:58'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:25:32'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:25:41'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:25:48'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:25:49'
+}
+{
+  message: '/update_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:25:53'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:25:53'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:26:01'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:26:02'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:26:27'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:26:29'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:26:30'
+}
+{
+  message: '/update_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:26:34'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:26:34'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:26:37'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:26:51'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:27:03'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:27:08'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:27:14'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:27:15'
+}
+{
+  message: '/update_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:27:15'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:27:21'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:27:22'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:27:23'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:27:26'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:27:26'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:27:32'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:27:34'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:27:37'
+}
+{
+  message: '/update_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:27:44'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:27:44'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:28:38'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:28:38'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:29:19'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:29:27'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:29:30'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:29:32'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:29:41'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:29:42'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:29:42'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:29:47'
+}
+{
+  message: '/update_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:30:00'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:30:03'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:30:12'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:30:17'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:30:24'
+}
+{
+  message: '/update_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:30:27'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:30:27'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:32:01'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:32:07'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:32:18'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:32:39'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:32:40'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:32:41'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:32:41'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:32:44'
+}
+{
+  message: '/update_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:33:03'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:33:03'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:33:16'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:33:17'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:33:18'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:33:18'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:33:19'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-04 18:33:21'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-05 10:02:09'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-05 10:02:17'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-05 10:03:28'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-05 10:04:12'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-05 10:04:25'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-05 10:04:28'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-05 10:04:33'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-05 10:04:35'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-05 10:04:35'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-05 10:04:36'
+}
+{
+  message: '/create_notification -- POST -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-05 10:04:37'
+}
+{
+  message: '/get_homework -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-05 10:04:38'
+}
+{
+  message: '/get_notification -- GET -- Success',
+  level: 'info',
+  services: 'user-service',
+  timestamp: '2023-09-05 10:04:39'
+}
